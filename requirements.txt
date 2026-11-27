@@ -1,1 +1,5 @@
-kafka-python-ng == 2.2.3
+# Dependencia original utilizada en el instituto
+# kafka-python-ng==2.2.3
+
+# Dependencia utilizada para resolver los problemas del consumidor
+kafka-python==3.0.13

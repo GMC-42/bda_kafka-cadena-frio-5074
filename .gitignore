@@ -1,0 +1,9 @@
+# Entornos virtuales
+.venv/
+.venv313/
+.venv_test/
+
+# Archivos temporales
+__pycache__/
+*.pyc
+.vscode/
